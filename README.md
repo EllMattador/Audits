@@ -63,5 +63,4 @@ With a strong background in blockchain security, I specialize in identifying vul
   </a>
 </p>
 
----
 
