@@ -44,8 +44,9 @@ With a strong background in blockchain security, I specialize in identifying vul
 
 ## Skills & Expertise
 
-- **Languages:** Solidity,
-- **Tools:** Foundry, Hardhat, Slither, Mythril
+- **Languages:** Solidity, JavaScript, Python
+- **Frameworks:** Web3.js, Ethers.js
+- **Tools:** Foundry, Hardhat, Slither,
 - **Specializations:** DeFi protocols, Staking mechanisms, Token economics, Access control vulnerabilities
 
 ---
