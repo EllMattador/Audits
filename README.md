@@ -53,13 +53,13 @@ With a strong background in blockchain security, I specialize in identifying vul
 ## Contacts 
 <p align="left" dif="auto">
   <a href="https://x.com/0xmattador" target="_blank">
-    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/New-Twitter-Logo.png" alt="X/Twitter" width="45" height="45" style="max-width: 100%; height: auto; max-height: 45px;"/>
+    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/New-Twitter-Logo.png" alt="X/Twitter" width="40" height="40" style="max-width: 100%; height: auto; max-height: 40px;"/>
   </a>
   <a href="https://t.me/Ell_mattador" target="_blank">
-    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/telegram-color.svg" alt="Telegram" width="45" height="45" style="max-width: 100%; height: auto; max-height: 45px;"/>
+    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/telegram-color.svg" alt="Telegram" width="40" height="40" style="max-width: 100%; height: auto; max-height: 40px;"/>
   </a>
   <a href="https://linkedin.com/in/your-linkedin" target="_blank">
-    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/linkedin-color.svg" alt="LinkedIn" width="45" height="45" style="max-width: 100%; height: auto; max-height: 45px;"/>
+    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/linkedin-color.svg" alt="LinkedIn" width="40" height="40" style="max-width: 100%; height: auto; max-height: 40px;"/>
   </a>
 </p>
 
