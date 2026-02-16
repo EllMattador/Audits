@@ -50,3 +50,18 @@ With a strong background in blockchain security, I specialize in identifying vul
 
 ---
 
+## Contacts 
+<p align="left" dif="auto">
+  <a href="https://x.com/0xmattador" target="_blank">
+    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/New-Twitter-Logo.png" alt="X/Twitter" width="50" height="50"/>
+  </a>
+  <a href="https://t.me/Ell_mattador" target="_blank">
+    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/telegram-color.svg" alt="Telegram" width="50" height="50"/>
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin" target="_blank">
+    <img src="https://raw.githubusercontent.com/EllMattador/Logos/main/linkedin-color.svg" alt="LinkedIn" width="50" height="50"/>
+  </a>
+</p>
+
+---
+
